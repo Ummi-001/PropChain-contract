@@ -1,5 +1,5 @@
 # 🛡️ Automated Security & Mutation Audit Log
-Generated on: Sun Nov 29 09:52:21 UTC 2026
+Generated on: Mon Nov 30 11:06:06 UTC 2026
 ---
 ## 📦 Dependency License & Advisory Checks (cargo-deny)
 ```text
@@ -9,13 +9,13 @@ Generated on: Sun Nov 29 09:52:21 UTC 2026
 [0m[36m20[0m [0m[36m│[0m [0m[31munlicensed[0m = "deny"
    [0m[36m│[0m [0m[31m━━━━━━━━━━[0m
 
-2026-11-29 09:52:21 [[31mERROR[0m] failed to validate configuration file /home/runner/work/PropChain-contract/PropChain-contract/deny.toml[0m
+2026-11-30 11:06:06 [[31mERROR[0m] failed to validate configuration file /home/runner/work/PropChain-contract/PropChain-contract/deny.toml[0m
 ```
 ---
 ## 🔍 Vulnerability Advisory Scans (cargo-audit)
 ```text
 [0m[0m[1m[32m    Fetching[0m advisory database from `https://github.com/RustSec/advisory-db.git`
-[0m[0m[1m[32m      Loaded[0m 1571 security advisories (from /home/runner/.cargo/advisory-db)
+[0m[0m[1m[32m      Loaded[0m 1590 security advisories (from /home/runner/.cargo/advisory-db)
 [0m[0m[1m[32m    Updating[0m crates.io index
 [0m[0m[1m[32m    Scanning[0m Cargo.lock for vulnerabilities (829 crate dependencies)
 [0m[0m[1m[31mCrate:    [0m crypto-bigint
@@ -25,6 +25,22 @@ Generated on: Sun Nov 29 09:52:21 UTC 2026
 [0m[0m[1m[31mID:       [0m RUSTSEC-2026-0387
 [0m[0m[1m[31mURL:      [0m https://github.com/RustCrypto/crypto-bigint/pull/1365
 [0m[0m[1m[31mSolution: [0m Upgrade to >=0.7.6
+
+[0m[0m[1m[31mCrate:    [0m curve25519-dalek
+[0m[0m[1m[31mVersion:  [0m 3.2.0
+[0m[0m[1m[31mTitle:    [0m Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+[0m[0m[1m[31mDate:     [0m 2026-11-29
+[0m[0m[1m[31mID:       [0m RUSTSEC-2026-0620
+[0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0620
+[0m[0m[1m[31mSolution: [0m Upgrade to >=5.1.0
+
+[0m[0m[1m[31mCrate:    [0m curve25519-dalek
+[0m[0m[1m[31mVersion:  [0m 4.1.3
+[0m[0m[1m[31mTitle:    [0m Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+[0m[0m[1m[31mDate:     [0m 2026-11-29
+[0m[0m[1m[31mID:       [0m RUSTSEC-2026-0620
+[0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0620
+[0m[0m[1m[31mSolution: [0m Upgrade to >=5.1.0
 
 [0m[0m[1m[31mCrate:    [0m h2
 [0m[0m[1m[31mVersion:  [0m 0.3.27
@@ -347,7 +363,7 @@ Generated on: Sun Nov 29 09:52:21 UTC 2026
 [0m[0m[1m[33mVersion:  [0m 0.9.8
 [0m[0m[1m[33mWarning:  [0m yanked
 
-[0m[0m[1m[31merror:[0m 23 vulnerabilities found!
+[0m[0m[1m[31merror:[0m 25 vulnerabilities found!
 [0m[0m[1m[33mwarning:[0m 18 allowed warnings found
 ```
 ---
